@@ -1,10 +1,20 @@
+import { Route, Routes } from 'react-router-dom';
+import { Sidebar } from './components';
+import { DashboardPage, OrdersPage, UsersPage, ProductsPage } from './pages';
+
 const App = () => {
   return (
-    <div>
-      <h1>Welcome to the Fruit Shop</h1>
-      <h1 className='text-3xl font-bold underline text-amber-500'>
-        Hello world!
-      </h1>
+    <div className='bg-gray-100 min-h-screen flex'>
+      <Sidebar />
+
+      <main className='flex-1 p-8 overflow-y-auto'>
+        <Routes>
+          <Route path='/' element={<DashboardPage />} />
+          <Route path='/orders' element={<OrdersPage />} />
+          <Route path='/users' element={<UsersPage />} />
+          <Route path='/products' element={<ProductsPage />} />
+        </Routes>
+      </main>
     </div>
   );
 };
