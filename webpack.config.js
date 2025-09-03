@@ -15,6 +15,11 @@ module.exports = {
         test: /\.(png|jpg|gif|woff|woff2|ttf|eot|svg)$/,
         type: "asset", // For copying files to output
       },
+      {
+        test: /\.css$/,
+        include: path.resolve(__dirname, 'src'),
+        use: ["style-loader", "css-loader", "postcss-loader"],
+      },
     ],
   },
   resolve: {
