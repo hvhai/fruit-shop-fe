@@ -1,6 +1,14 @@
 import { Route, Routes } from 'react-router-dom';
 import { Sidebar } from './components';
-import { DashboardPage, OrdersPage, UsersPage, ProductsPage } from './pages';
+import {
+  DashboardPage,
+  OrderCreationPage,
+  OrdersPage,
+  ProductCreationPage,
+  ProductsPage,
+  UserCreationPage,
+  UsersPage,
+} from './pages';
 
 const App = () => {
   return (
@@ -11,8 +19,11 @@ const App = () => {
         <Routes>
           <Route path='/' element={<DashboardPage />} />
           <Route path='/orders' element={<OrdersPage />} />
+          <Route path='/orders/create' element={<OrderCreationPage />} />
           <Route path='/users' element={<UsersPage />} />
+          <Route path='/users/create' element={<UserCreationPage />} />
           <Route path='/products' element={<ProductsPage />} />
+          <Route path='/products/create' element={<ProductCreationPage />} />
         </Routes>
       </main>
     </div>

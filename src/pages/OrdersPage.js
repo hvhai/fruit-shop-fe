@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 const OrdersPage = () => {
   return (
     <>
@@ -5,12 +7,14 @@ const OrdersPage = () => {
         <h1 className='text-4xl font-extrabold text-gray-800 mb-8'>
           Order Management
         </h1>
+        <Link to='/orders/create'>
         <button
           data-page='create-order'
           className='change-page-btn mb-6 px-6 py-3 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition-colors duration-200'
         >
           + Create New Order
         </button>
+        </Link>
         <div className='bg-white p-6 rounded-2xl shadow-lg border border-gray-200 overflow-x-auto'>
           <table className='w-full table-auto'>
             <thead>
