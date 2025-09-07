@@ -41,13 +41,12 @@ const OrdersPage = () => {
                 </td>
                 <td className='py-3 px-6'>$125.50</td>
                 <td className='py-3 px-6'>
-                  <a
-                    href='#'
-                    data-page='order-detail'
+                  <Link
+                    to='/orders/83746'
                     className='change-page-btn text-blue-500 hover:underline'
                   >
                     View Details
-                  </a>
+                  </Link>
                 </td>
               </tr>
               <tr className='border-b border-gray-200 hover:bg-gray-100'>

@@ -7,12 +7,12 @@ const UsersPage = () => {
         User Management
       </h1>
       <Link to='/users/create'>
-        <button
-          data-page='create-user'
-          className='change-page-btn mb-6 px-6 py-3 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition-colors duration-200'
-        >
-          + Create New User
-        </button>
+      <button
+        data-page='create-user'
+        className='change-page-btn mb-6 px-6 py-3 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition-colors duration-200'
+      >
+        + Create New User
+      </button>
       </Link>
       <div className='bg-white p-6 rounded-2xl shadow-lg border border-gray-200 overflow-x-auto'>
         <table className='w-full table-auto'>
@@ -36,13 +36,13 @@ const UsersPage = () => {
                 </span>
               </td>
               <td className='py-3 px-6'>
-                <a
-                  href='#'
+                <Link
+                  to='/users/janedoe'
                   data-page='user-detail'
                   className='change-page-btn text-blue-500 hover:underline'
                 >
                   View Details
-                </a>
+                </Link>
               </td>
             </tr>
             <tr className='border-b border-gray-200 hover:bg-gray-100'>

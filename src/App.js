@@ -3,10 +3,13 @@ import { Sidebar } from './components';
 import {
   DashboardPage,
   OrderCreationPage,
+  OrderDetailsPage,
   OrdersPage,
   ProductCreationPage,
+  ProductDetailsPage,
   ProductsPage,
   UserCreationPage,
+  UserDetailsPage,
   UsersPage,
 } from './pages';
 
@@ -20,10 +23,13 @@ const App = () => {
           <Route path='/' element={<DashboardPage />} />
           <Route path='/orders' element={<OrdersPage />} />
           <Route path='/orders/create' element={<OrderCreationPage />} />
+          <Route path='/orders/:id' element={<OrderDetailsPage />} />
           <Route path='/users' element={<UsersPage />} />
           <Route path='/users/create' element={<UserCreationPage />} />
+          <Route path='/users/:id' element={<UserDetailsPage />} />
           <Route path='/products' element={<ProductsPage />} />
           <Route path='/products/create' element={<ProductCreationPage />} />
+          <Route path='/products/:id' element={<ProductDetailsPage />} />
         </Routes>
       </main>
     </div>
